@@ -257,4 +257,3 @@ Provider coverage, pricing, business onboarding, pickup availability, and API ac
 # Implementation status (2026-12-02)
 
 This document describes the broader future admin architecture. The current content-management implementation is Sanity Studio at `/studio`, protected by Sanity sign-in and project membership; `/admin` redirects to it. Published Sanity content now feeds the public site for Homepage, About, Artists, Products, Events, Sound/Music, and editorial. Orders, payment/shipping operations, newsletter delivery, and submission workflows described below are not implemented yet. See `SANITY_SETUP.md` for current setup steps.
-
