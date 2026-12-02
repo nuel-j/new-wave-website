@@ -3,7 +3,7 @@ import config from "../sanity.config";
 
 export default function StudioPage() {
   return (
-    <div style={{ minHeight: "100vh" }}>
+    <div style={{ width: "100%", height: "100dvh", minHeight: "100vh", overflow: "hidden" }}>
       <Studio config={config} />
     </div>
   );

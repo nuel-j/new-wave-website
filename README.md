@@ -1,5 +1,21 @@
 # New Wave website
 
+> Current implementation checkpoint · 2026-12-02
+
+## Current implementation
+
+- React, TypeScript, and Vite app deployed as Cloudflare Worker static assets.
+- Sanity project `o9wcuk9w`, dataset `production`; authenticated Sanity Studio is mounted at `/studio`.
+- `/admin` redirects to `/studio`. Sanity's own account sign-in and project membership control who can edit; the app does not keep admin credentials in the browser.
+- Published Sanity content feeds the public homepage, About, Artists, Shop products (including image, description, and price), Events, Sound/Music, and New Wave editorial. Empty content uses the existing prototype fallback until real documents are published.
+- Homepage and About singleton documents are pinned in Studio; other content types use Sanity's standard draft/publish workflow.
+
+See [`docs/SANITY_SETUP.md`](docs/SANITY_SETUP.md) for required Sanity access and CORS setup. The production dataset currently has no published content, so an authorized editor must add and publish the actual site content.
+
+The content CMS is wired; commerce checkout/payments, ticket checkout, inventory, audio playback, newsletter delivery, and artist submissions still need provider-backed integrations and credentials. The previously discussed visual redesign remains a separate next phase and is not included in this checkpoint.
+
+Build locally with `npm install` and `npm run build`.
+
 > Version 1.3 · 2026-11-18 · Source of truth for the website project
 
 New Wave is a lifestyle and culture brand whose website should let visitors feel its calm, relaxed, uplifting beach energy. It is not tied to Lagos or any specific location. The website should feel like a playful coastal club and independent culture publication: retro-futurist digital nostalgia, anime-inspired 3D character art, and a blue-led palette capped at five colors.

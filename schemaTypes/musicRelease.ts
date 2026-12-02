@@ -1,5 +1,5 @@
 import { defineType, defineField } from "sanity";
-import { publishStateField, seoFields, slugField } from "./shared";
+import { seoFields, slugField } from "./shared";
 
 export const musicRelease = defineType({
   name: "musicRelease",
@@ -17,7 +17,6 @@ export const musicRelease = defineType({
     defineField({ name: "spotifyUrl", title: "Spotify URL", type: "url" }),
     defineField({ name: "appleMusicUrl", title: "Apple Music URL", type: "url" }),
     defineField({ name: "youtubeUrl", title: "YouTube URL", type: "url" }),
-    publishStateField,
     ...seoFields,
   ],
   preview: { select: { title: "title", subtitle: "releaseType", media: "coverArt" } },

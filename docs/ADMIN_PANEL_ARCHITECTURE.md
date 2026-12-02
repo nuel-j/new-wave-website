@@ -1,5 +1,9 @@
 # New Wave Admin Control Room — Architecture & Content Model
 
+## Implementation status (2026-12-02)
+
+This document describes the broader future admin architecture. The current content-management implementation is Sanity Studio at `/studio`, protected by Sanity sign-in and project membership; `/admin` redirects to it. Published Sanity content now feeds the public site for Homepage, About, Artists, Products, Events, Sound/Music, and editorial. Orders, payment/shipping operations, newsletter delivery, and submission workflows described below are not implemented yet. See `SANITY_SETUP.md` for current setup steps.
+
 Status: proposed implementation plan
 Date: 2026-11-23
 
@@ -250,3 +254,7 @@ Provider coverage, pricing, business onboarding, pickup availability, and API ac
 - No payment provider account/keys or shipping provider credentials are configured in this repository.
 - The existing public website still uses hard-coded prototype content.
 - A panel UI alone would not be a real CMS. Do not label the admin fully functional until content persistence, authenticated access, public data fetching, and publishing have all been tested.
+# Implementation status (2026-12-02)
+
+This document describes the broader future admin architecture. The current content-management implementation is Sanity Studio at `/studio`, protected by Sanity sign-in and project membership; `/admin` redirects to it. Published Sanity content now feeds the public site for Homepage, About, Artists, Products, Events, Sound/Music, and editorial. Orders, payment/shipping operations, newsletter delivery, and submission workflows described below are not implemented yet. See `SANITY_SETUP.md` for current setup steps.
+

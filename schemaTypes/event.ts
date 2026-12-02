@@ -1,5 +1,5 @@
 import { defineType, defineField } from "sanity";
-import { publishStateField, seoFields, slugField } from "./shared";
+import { seoFields, slugField } from "./shared";
 
 export const event = defineType({
   name: "event",
@@ -16,7 +16,6 @@ export const event = defineType({
     defineField({ name: "startsAt", title: "Start date and time", type: "datetime" }),
     defineField({ name: "endsAt", title: "End date and time", type: "datetime" }),
     defineField({ name: "ticketUrl", title: "External ticket URL", type: "url" }),
-    publishStateField,
     ...seoFields,
   ],
   preview: { select: { title: "title", subtitle: "startsAt", media: "poster" } },

@@ -1,5 +1,17 @@
 # New Wave project backlog
 
+## 2026-12-02 checkpoint
+
+- [x] Replace the browser-only admin preview with the authenticated Sanity Studio at `/studio`; `/admin` redirects there.
+- [x] Connect published Sanity content to the public pages for Homepage, About, Artists, Shop, Events, Sound/Music, and New Wave editorial.
+- [x] Add Homepage and About singleton shortcuts to Studio navigation and use Sanity draft/publish status.
+- [ ] Add the owner's authorized email to Sanity project `o9wcuk9w` and confirm the production site origin is allowed in Sanity CORS with credentials.
+- [ ] Enter and publish approved production content. The current production dataset is empty.
+- [ ] Deploy the checkpoint branch through the Cloudflare production workflow after review/merge; production deployment was not available to verify from this workspace.
+- [ ] Continue the previously discussed visual redesign only after this admin checkpoint is reviewed. Preserve the art-led coastal direction and design references captured in project chat; redesign is intentionally outside this code change.
+
+The CMS wiring is complete in code, but external sign-in, content population, and Cloudflare publication depend on the owner’s Sanity and Cloudflare accounts. Checkout/payments, ticketing, inventory, audio playback, newsletter delivery, and artist submissions remain separate provider integrations.
+
 > Version 1.6 · Updated 2026-11-18
 
 ## Discovery — answered 2026-11-18

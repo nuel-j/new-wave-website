@@ -1,5 +1,5 @@
 import { defineType, defineField } from "sanity";
-import { publishStateField, seoFields, slugField } from "./shared";
+import { seoFields, slugField } from "./shared";
 
 export const editorial = defineType({
   name: "editorial",
@@ -14,7 +14,6 @@ export const editorial = defineType({
     defineField({ name: "body", title: "Content", type: "array", of: [{ type: "block" }, { type: "image", options: { hotspot: true } }] }),
     defineField({ name: "author", title: "Author", type: "string" }),
     defineField({ name: "publishedAt", title: "Publish date", type: "datetime" }),
-    publishStateField,
     ...seoFields,
   ],
   preview: { select: { title: "title", subtitle: "format", media: "coverImage" } },

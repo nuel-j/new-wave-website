@@ -1,5 +1,5 @@
 import { defineType, defineField } from "sanity";
-import { publishStateField, seoFields, slugField } from "./shared";
+import { seoFields, slugField } from "./shared";
 
 export const artist = defineType({
   name: "artist",
@@ -16,7 +16,6 @@ export const artist = defineType({
     defineField({ name: "instagram", title: "Instagram URL", type: "url" }),
     defineField({ name: "spotify", title: "Spotify URL", type: "url" }),
     defineField({ name: "appleMusic", title: "Apple Music URL", type: "url" }),
-    publishStateField,
     ...seoFields,
   ],
   preview: { select: { title: "name", media: "portrait", subtitle: "shortBio" } },
